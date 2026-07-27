@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Analyzer",
+  "description": "Production-quality AI Resume Analyzer with ATS Scoring, Skill Gap Extraction, Job Description Matching, PDF resume parsing, and Interactive Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
